@@ -1,0 +1,124 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.4/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Geiller, Tristan (2023) Molecularly Identified CA1 Interneuron Dynamics
+  (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000625/draft
+contributor:
+- affiliation:
+  - identifier: https://ror.org/00hj8s172
+    name: Columbia University
+    schemaKey: Affiliation
+  email: gz2333@columbia.edu
+  includeInCitation: false
+  name: Zakka, George
+  roleName:
+  - dcite:DataCurator
+  - dcite:DataManager
+  - dcite:Maintainer
+  - dcite:ProjectMember
+  - dcite:Researcher
+  - dcite:Software
+  - dcite:Resources
+  - dcite:Supervision
+  - dcite:Affiliation
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/00hj8s172
+    name: Columbia University
+    schemaKey: Affiliation
+  awardNumber: ''
+  email: tristan.geiller@gmail.com
+  includeInCitation: true
+  name: Geiller, Tristan
+  roleName:
+  - dcite:ContactPerson
+  - dcite:Author
+  - dcite:DataCollector
+  schemaKey: Person
+  url: http://www.columbia.edu/~tcg2117/
+- awardNumber: 1R01MH100631
+  contactPoint: []
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: https://www.nimh.nih.gov/index.shtml
+- awardNumber: 1U19NS104590
+  contactPoint: []
+  identifier: https://ror.org/01s5ya894
+  includeInCitation: false
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.ninds.nih.gov/
+- awardNumber: 1R01NS094668
+  contactPoint: []
+  identifier: https://ror.org/01s5ya894
+  includeInCitation: false
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+  url: http://www.ninds.nih.gov/
+dateCreated: '2023-09-06T16:30:08.447291+00:00'
+description: 'This dataset was collected to examine the dynamics of mouse interneurons
+  whose subtypes were molecularly identified. 231 ROIs were observed over 3 separate
+  imaging sessions. For each session you will find the following:
+
+  - Raw images (individual cropped ROIs)
+
+  - DfOverF traces
+
+  - Fluorescence traces
+
+  - Subtype of each ROI (some are undetermined)
+
+  - Timing of water rewards
+
+  - Time-stamped position of subject
+
+
+
+  Data was collected by Tristan Geiller at the Losonczy Lab using two photon calcium
+  imaging and head-fixed mice running on a voluntary treadmill.'
+ethicsApproval: []
+id: DANDI:000625/draft
+identifier: DANDI:000625
+keywords:
+- 2-photon calcium imaging
+- interneuron
+- hippocampus
+- ca1
+- mouse
+- head-fixed
+- treadmill
+- Losonczy Lab
+- Columbia University
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000625/versions/draft/assets/
+name: Molecularly Identified CA1 Interneuron Dynamics
+protocol: []
+relatedResource:
+- name: Large-Scale 3D Two-Photon Imaging of Molecularly Identified CA1 Interneuron
+    Dynamics in Behaving Mice
+  relation: dcite:IsPublishedIn
+  schemaKey: Resource
+  url: https://doi.org/10.1016/j.neuron.2020.09.013
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.4
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000625/draft
+version: draft
+wasGeneratedBy: []
